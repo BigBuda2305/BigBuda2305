@@ -9,7 +9,7 @@
   <path d="M0 155 C220 115, 420 185, 680 120 C790 92, 880 128, 960 98" stroke="#1D6F63" stroke-width="2.2" fill="none" opacity="0.65"/>
   <path d="M0 172 C260 140, 480 192, 740 142 C835 124, 905 148, 960 132" stroke="#4FB8A8" stroke-width="1.2" fill="none" opacity="0.35"/>
   <circle cx="56" cy="52" r="5" fill="#4FB8A8"/>
-  <text x="72" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#84B8AF" letter-spacing="1.8">MEXICO CITY · MECATRÓNICA · MAKER LAB</text>
-  <text x="52" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="700" fill="#F3F2EE" letter-spacing="-0.8">Alexis García (BigBuda2305)</text>
-  <text x="52" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#A6B2C0">Del silicio y el diseño 3D al control PLC en tiempo real y Python.</text>
+  <text x="72" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#84B8AF" letter-spacing="1.8">MEXICO CITY · MECATRÓNICA · AUTOMATIZACIÓN</text>
+  <text x="52" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="700" fill="#F3F2EE" letter-spacing="-0.8">Alexis García · BigBuda2305</text>
+  <text x="52" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#A6B2C0">Ingeniería que sale de la pantalla.</text>
 </svg>

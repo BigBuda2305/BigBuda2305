@@ -1,56 +1,60 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Alexis García — Mecatrónica, Automatización y Maker Lab" width="100%" />
+  <img src="./assets/banner.svg" alt="Alexis García — Ingeniería que sale de la pantalla" width="100%" />
 </p>
 
-Soy ingeniero en mecatrónica y *maker* en Ciudad de México. Me mueve cerrar el ciclo completo entre el mundo físico y el software: diseñar una tarjeta de 24 V en KiCad, modelar su gabinete en FreeCAD, programar la lógica en PLC y validar cada señal con simulación o pruebas automatizadas en Python.
-
-Cuando no estoy peleando con un lazo PID o enrutando pistas, trabajo con hip-hop y rap de fondo, sigo de cerca el anime y exploro herramientas nuevas —desde gemelos digitales hasta servidores MCP— para ver hasta dónde pueden acelerar el flujo real de ingeniería.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-14191F?style=flat-square&logo=python&logoColor=4FB8A8" alt="Python" />
+  <img src="https://img.shields.io/badge/PLC_IEC_61131--3-14191F?style=flat-square&logo=siemens&logoColor=4FB8A8" alt="PLC IEC 61131-3" />
+  <img src="https://img.shields.io/badge/KiCad-14191F?style=flat-square&logo=kicad&logoColor=4FB8A8" alt="KiCad" />
+  <img src="https://img.shields.io/badge/FreeCAD-14191F?style=flat-square&logo=freecad&logoColor=4FB8A8" alt="FreeCAD" />
+  <img src="https://img.shields.io/badge/Scilab-14191F?style=flat-square&logoColor=4FB8A8" alt="Scilab" />
+  <img src="https://img.shields.io/badge/Docker-14191F?style=flat-square&logo=docker&logoColor=4FB8A8" alt="Docker" />
+  <img src="https://img.shields.io/badge/Modbus_TCP-14191F?style=flat-square&logoColor=4FB8A8" alt="Modbus TCP" />
+</p>
 
 ---
 
-### Del taller a la pantalla
+> *Ingeniería que sale de la pantalla.*
+
+¡Qué tal! 👋 Soy **Alexis García** (`BigBuda2305`), ingeniero en mecatrónica en la Ciudad de México 🇲🇽. Desde siempre me ha dado curiosidad entender los sistemas a detalle, ver qué hay detrás de cómo funcionan y armar proyectos propios desde cero, sobre todo cuando mezclan algo físico con código.
+
+Hoy desarrollo sistemas de automatización y herramientas técnicas por mi cuenta, buscando oportunidades de mejora para simplificar procesos sin perder el orden ni la congruencia del proyecto. También ando explorando cómo meter IA y flujos automatizados en el trabajo de ingeniería sin perder el control de lo que pasa por debajo.
+
+Fuera de eso, casi todo lo que armo sale con buen hip-hop o rap de fondo 🎧. Me encanta el mundo *maker*, curiosear qué tecnología nueva vale la pena probar y desconectar un rato viendo anime.
+
+Actualmente busco oportunidades en **automatización y mecatrónica** para impulsar mi carrera y seguir creciendo en proyectos con impacto real. Si quieres ver lo que he estado construyendo, date una vuelta por mi portafolio *(próximamente en `bigbuda2305.github.io`)* o escríbeme por [LinkedIn](https://www.linkedin.com/in/aagr230502). 🚀
+
+---
+
+### Un vistazo a mis proyectos
 
 <table>
   <tr>
     <td width="50%" align="center">
       <img src="./assets/freecad_enclosure.png" alt="Gabinete riel DIN con PCB 24V en FreeCAD" width="100%" /><br/>
-      <sub><strong>ECAD + MCAD:</strong> PCB 24V (0 errores DRC) dentro de su gabinete DIN EN 50022.</sub>
+      <sub><strong>ECAD + MCAD:</strong> Diseño electrónico y gabinete DIN en 3D.</sub>
     </td>
     <td width="50%" align="center">
       <img src="./assets/oip_fill_cell.png" alt="Celda de llenado paramétrica en Open Industry Project" width="100%" /><br/>
-      <sub><strong>Gemelo Digital:</strong> Tanque paramétrico FreeCAD operando en celda OIP con ST.</sub>
+      <sub><strong>Gemelo Digital:</strong> Celda de llenado paramétrica en simulación 3D.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <img src="./assets/scilab_pid.png" alt="Respuesta PID en Scilab" width="100%" /><br/>
-      <sub><strong>Control PID:</strong> Rampa, perturbación y apertura de válvula en cisterna de 1000 L.</sub>
+      <sub><strong>Control PID:</strong> Modelado y sintonización ante perturbaciones.</sub>
     </td>
     <td width="50%" align="center">
       <img src="./assets/bmw_tui.png" alt="TUI de diagnóstico UDS para BMW F20" width="100%" /><br/>
-      <sub><strong>Diagnóstico UDS:</strong> TUI en Python para escaneo de ECUs y telemetría BMW F20.</sub>
+      <sub><strong>Diagnóstico UDS:</strong> Interfaz en terminal para escaneo vehicular.</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### Sistemas construidos
-
-| # | Proyecto | Stack principal | Resultado verificado |
-| :--- | :--- | :--- | :--- |
-| **01** | **Validador y Automatizador de Reportes** | Python, `pandas`, `openpyxl`, `pytest` | `20/20` pruebas aprobadas; auditoría por fila en CSV/XLSX |
-| **02** | **Estación Clasificadora PLC** | OpenPLC v4 (Ladder), Modbus TCP, OIP | `26` escalones, polling `100 ms`, desvío y falla de atasco |
-| **03** | **Control PID de Cisterna 1000 L** | Scilab, OpenPLC (`ST`), `unittest` | `2.40%` sobreimpulso, transferencia *bumpless* (`5/5` PASS) |
-| **04** | **Interfaz I/O Industrial 24V + DIN** | KiCad `10.0.8`, FreeCAD `26.3.0` | PCB `100×75 mm`, `0` errores ERC/DRC, `9` Gerbers + STEP |
-| **05** | **Gemelo Digital de Llenado** | FreeCAD, OIP, Structured Text | Lata `355 ml` + tanque paramétrico (`1/1` test automático) |
-| **07** | **Stand Modular 3×3 m** | FreeCAD (`freecad-mcp`, CSG) | Geometría paramétrica dentro de `[0, 3000] mm` en 5 vistas |
-| **08** | **Escáner y Codificador OBD-II UDS** | Python, ISO 14229 UDS, TUI, MCP | `6` ECUs simuladas, transacciones con *rollback* (`38/38` PASS) |
-
----
-
-### Herramientas de cabecera
-
-`OpenPLC` · `Scilab` · `Open Industry Project` · `KiCad` · `FreeCAD` · `Python` · `Docker` · `Modbus TCP`
-
-[Conectar en LinkedIn](https://www.linkedin.com/in/aagr230502)
+<p align="center">
+  <a href="https://www.linkedin.com/in/aagr230502">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-1D6F63?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar en LinkedIn" />
+  </a>
+</p>
