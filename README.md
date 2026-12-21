@@ -22,7 +22,7 @@ Hoy desarrollo sistemas de automatización y herramientas técnicas por mi cuent
 
 Fuera de eso, me gusta ir al gimnasio, escuchar música, ver películas y anime. Me encanta el mundo *maker*, curiosear qué tecnología nueva vale la pena probar y desconectar un rato viendo anime.
 
-Actualmente busco oportunidades en **automatización y mecatrónica** para impulsar mi carrera y seguir creciendo en proyectos con impacto real. Si quieres ver lo que he estado construyendo, date una vuelta por [mi portafolio](https://bigbuda2305.github.io/) o escríbeme por [LinkedIn](https://www.linkedin.com/in/aagr230502). 🚀
+Actualmente busco oportunidades en **automatización y mecatrónica** para impulsar mi carrera y seguir creciendo en proyectos con impacto real. Si quieres ver lo que he estado construyendo, date una vuelta por [mi portafolio web](https://bigbuda2305.github.io/), revisa [mi portafolio de código](https://github.com/BigBuda2305/mechatronics-automation-portfolio) o escríbeme por [LinkedIn](https://www.linkedin.com/in/aagr230502). 🚀
 
 ---
 
