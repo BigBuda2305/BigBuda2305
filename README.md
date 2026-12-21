@@ -18,9 +18,9 @@
 
 ¡Qué tal! 👋 Soy **Alexis García** (`BigBuda2305`), ingeniero en mecatrónica en la Ciudad de México 🇲🇽. Desde siempre me ha dado curiosidad entender los sistemas a detalle, ver qué hay detrás de cómo funcionan y armar proyectos propios desde cero, sobre todo cuando mezclan algo físico con código.
 
-Hoy desarrollo sistemas de automatización y herramientas técnicas por mi cuenta, buscando oportunidades de mejora para simplificar procesos sin perder el orden ni la congruencia del proyecto. También ando explorando cómo meter IA y flujos automatizados en el trabajo de ingeniería sin perder el control de lo que pasa por debajo.
+Hoy desarrollo sistemas de automatización y herramientas técnicas por mi cuenta, buscando oportunidades de mejora para simplificar procesos sin perder el orden ni la congruencia del proyecto. También me estoy dedicando a explorar cómo integrar IA y flujos automatizados en el trabajo de ingeniería sin perder el control de lo que pasa por debajo.
 
-Fuera de eso, casi todo lo que armo sale con buen hip-hop o rap de fondo 🎧. Me encanta el mundo *maker*, curiosear qué tecnología nueva vale la pena probar y desconectar un rato viendo anime.
+Fuera de eso, me gusta ir al gimnasio, escuchar música, ver películas y anime. Me encanta el mundo *maker*, curiosear qué tecnología nueva vale la pena probar y desconectar un rato viendo anime.
 
 Actualmente busco oportunidades en **automatización y mecatrónica** para impulsar mi carrera y seguir creciendo en proyectos con impacto real. Si quieres ver lo que he estado construyendo, date una vuelta por mi portafolio *(próximamente en `bigbuda2305.github.io`)* o escríbeme por [LinkedIn](https://www.linkedin.com/in/aagr230502). 🚀
 
